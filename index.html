@@ -1,1 +1,1102 @@
-Welcome to vinaitheerthan.com
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>vinaitheerthan.com | Books, Statistical Services & Software</title>
+  <style>
+    /* Global Layout & Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f1f5f9;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b2e59 0%, #174978 100%);
+      color: #ffffff;
+      padding: 28px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 15px;
+      color: #bae6fd;
+    }
+
+    nav {
+      background-color: #0f172a;
+      border-bottom: 3px solid #7cb342;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px;
+      padding: 0 12px;
+    }
+
+    .nav-btn {
+      background: none;
+      border: none;
+      color: #f8fafc;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 14px 22px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-btn:hover,
+    .nav-btn.active {
+      background-color: #1e293b;
+      color: #a3e635;
+    }
+
+    main {
+      max-width: 1140px;
+      margin: 26px auto;
+      padding: 0 18px 40px;
+    }
+
+    .page-section {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 16px;
+      font-size: 13px;
+      color: #64748b;
+      border-top: 1px solid #e2e8f0;
+      background: #ffffff;
+    }
+
+    /* ==============================
+       PAGE 1: BOOKS
+       ============================== */
+    .books-page {
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    .books-intro {
+      margin: 0 0 22px 0;
+      padding: 14px 18px;
+      background: #ffffff;
+      border-left: 4px solid #7cb342;
+      border-radius: 0 8px 8px 0;
+      font-size: 15px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin: 0 0 16px 0;
+    }
+    .book-entry {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .book-cover-box {
+      width: 125px;
+      margin: 0 auto 12px auto;
+    }
+    .book-cover-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.14);
+      display: block;
+    }
+    .book-year {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #b45309;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 999px;
+      padding: 2px 10px;
+      margin-bottom: 10px;
+      width: fit-content;
+    }
+    .book-title {
+      margin: 0 0 8px 0;
+      font-size: 16.5px;
+      line-height: 1.35;
+      color: #0f172a;
+    }
+    .book-meta {
+      margin: 0 0 14px 0;
+      font-size: 13.5px;
+      color: #475569;
+    }
+    .amazon-buy-wrap {
+      margin-top: auto;
+      text-align: center;
+    }
+    .amazon-book-btn {
+      display: inline-block;
+      width: 100%;
+      background-color: #FF9900;
+      color: #111111 !important;
+      text-decoration: none !important;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 20px;
+      transition: background-color 0.2s ease;
+      margin-bottom: 6px;
+    }
+    .amazon-book-btn:hover {
+      background-color: #e68a00;
+    }
+    .amazon-mini-disclosure {
+      display: block;
+      font-size: 10.5px;
+      color: #64748b;
+      margin-top: 4px;
+      line-height: 1.25;
+    }
+
+    /* ==============================
+       PAGE 2: STATISTICAL SERVICES
+       ============================== */
+    .stat-services-area {
+      color: #1f2937;
+      line-height: 1.5;
+      width: 100%;
+    }
+    .stat-services-area .ss-hero {
+      background: linear-gradient(135deg, #0b2e59 0%, #174978 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 26px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 25px rgba(11, 46, 89, 0.14);
+    }
+    .stat-services-area .ss-hero-main {
+      flex: 1 1 320px;
+    }
+    .stat-services-area .ss-eyebrow {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #bae6fd;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    .stat-services-area .ss-hero h1 {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 0 0 10px 0;
+      color: #ffffff;
+    }
+    .stat-services-area .ss-hero h1 span {
+      display: block;
+      color: #facc15;
+    }
+    .stat-services-area .ss-hero p {
+      font-size: 14.5px;
+      font-style: italic;
+      color: #f1f5f9;
+      margin: 0;
+    }
+    .stat-services-area .ss-guarantees {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(140px, 1fr));
+      gap: 10px;
+    }
+    .stat-services-area .ss-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0f172a;
+      background: #ffffff;
+    }
+    .stat-services-area .badge-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 10px;
+      flex-shrink: 0;
+    }
+    .stat-services-area .badge-blue { background-color: #e0f2fe; }
+    .stat-services-area .badge-blue .badge-check { background-color: #0284c7; }
+    .stat-services-area .badge-green { background-color: #dcfce7; }
+    .stat-services-area .badge-green .badge-check { background-color: #16a34a; }
+    .stat-services-area .badge-purple { background-color: #f3e8ff; }
+    .stat-services-area .badge-purple .badge-check { background-color: #7e22ce; }
+    .stat-services-area .badge-amber { background-color: #fef3c7; }
+    .stat-services-area .badge-amber .badge-check { background-color: #d97706; }
+
+    .stat-services-area .ss-row { margin-bottom: 20px; }
+    .stat-services-area .ss-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .stat-services-area .ss-grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+    .stat-services-area .ss-grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+
+    .stat-services-area .ss-card {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      background-color: #ffffff;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+      display: flex;
+      flex-direction: column;
+    }
+    .stat-services-area .ss-card-header {
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .stat-services-area .ss-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.88);
+      flex-shrink: 0;
+    }
+    .stat-services-area .ss-card-header h2 {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin: 0;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .stat-services-area .ss-card-body {
+      padding: 14px;
+      flex-grow: 1;
+    }
+    .stat-services-area .ss-two-col-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 8px;
+    }
+    .stat-services-area .ss-card-body ul,
+    .stat-services-area .ss-subcard ul {
+      margin: 0;
+      padding-left: 16px;
+      list-style: disc;
+    }
+    .stat-services-area .ss-card-body li,
+    .stat-services-area .ss-subcard li {
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: #1e293b;
+      margin-bottom: 5px;
+    }
+
+    .stat-services-area .theme-blue { background-color: #f0f9ff; border-color: #bae6fd; }
+    .stat-services-area .theme-blue .ss-card-header { background-color: #bae6fd; }
+    .stat-services-area .theme-purple { background-color: #faf5ff; border-color: #e9d5ff; }
+    .stat-services-area .theme-purple .ss-card-header { background-color: #e9d5ff; }
+    .stat-services-area .theme-amber { background-color: #fffbeb; border-color: #fde68a; }
+    .stat-services-area .theme-amber .ss-card-header { background-color: #fde68a; }
+    .stat-services-area .theme-red { background-color: #fef2f2; border-color: #fecaca; }
+    .stat-services-area .theme-red .ss-card-header { background-color: #fecaca; }
+    .stat-services-area .theme-teal { background-color: #f0fdfa; border-color: #99f6e4; }
+    .stat-services-area .theme-teal .ss-card-header { background-color: #99f6e4; }
+    .stat-services-area .theme-plum { background-color: #fdf4ff; border-color: #f5d0fe; }
+    .stat-services-area .theme-plum .ss-card-header { background-color: #f5d0fe; }
+    .stat-services-area .theme-sky { background-color: #f0f9ff; border-color: #bae6fd; }
+    .stat-services-area .theme-sky .ss-card-header { background-color: #bae6fd; }
+    .stat-services-area .theme-green { background-color: #f0fdf4; border-color: #bbf7d0; }
+    .stat-services-area .theme-green .ss-card-header { background-color: #bbf7d0; }
+    .stat-services-area .theme-orange { background-color: #fff7ed; border-color: #fed7aa; }
+    .stat-services-area .theme-orange .ss-card-header { background-color: #fed7aa; }
+
+    .stat-services-area .ss-advanced-section {
+      background-color: #eef2ff;
+      border: 1px solid #c7d2fe;
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 22px;
+    }
+    .stat-services-area .ss-advanced-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .stat-services-area .ss-sigma {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .stat-services-area .ss-advanced-header h2 {
+      font-size: 17px;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .stat-services-area .ss-subcard {
+      background-color: #ffffff;
+      border: 1px solid #dbeafe;
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .stat-services-area .ss-subcard h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0 0 8px 0;
+      padding-bottom: 5px;
+      border-bottom: 2px solid #eff6ff;
+    }
+
+    .stat-services-area .ss-tools-section {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 20px 16px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+    .stat-services-area .ss-tools-title-wrap { margin-bottom: 16px; }
+    .stat-services-area .ss-tools-title {
+      display: inline-block;
+      background-color: #0b2e59;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      padding: 6px 20px;
+      border-radius: 999px;
+      margin: 0;
+    }
+    .stat-services-area .ss-tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+      gap: 10px;
+    }
+    .stat-services-area .ss-tool-item {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #334155;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    }
+    .stat-services-area .tool-badge {
+      width: 40px;
+      height: 28px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 10.5px;
+      color: #ffffff;
+    }
+    .stat-services-area .tool-spss { background-color: #dc2626; }
+    .stat-services-area .tool-r { background-color: #2563eb; }
+    .stat-services-area .tool-sas { background-color: #0284c7; }
+    .stat-services-area .tool-stata { background-color: #1d4ed8; }
+    .stat-services-area .tool-excel { background-color: #15803d; }
+    .stat-services-area .tool-python { background-color: #ca8a04; }
+    .stat-services-area .tool-prism { background-color: #4f46e5; }
+    .stat-services-area .tool-minitab { background-color: #16a34a; }
+    .stat-services-area .tool-epi { background-color: #0e7490; }
+    .stat-services-area .tool-matlab { background-color: #ea580c; }
+    .stat-services-area .tool-gpower { background-color: #15803d; }
+    .stat-services-area .tool-pbi { background-color: #eab308; color: #0f172a; }
+    .stat-services-area .tool-tableau { background-color: #0369a1; }
+    .stat-services-area .tool-other { background-color: #475569; }
+
+    .stat-services-area .ss-cta-banner {
+      background: linear-gradient(135deg, #0b2e59 0%, #1e3a8a 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .stat-services-area .ss-cta-text h3 {
+      font-size: 18px;
+      font-weight: 700;
+      font-style: italic;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .stat-services-area .ss-cta-text p {
+      font-size: 14px;
+      color: #bae6fd;
+      margin: 0;
+    }
+    .stat-services-area .ss-cta-action {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .stat-services-area .ss-cta-btn {
+      background-color: #facc15;
+      color: #0f172a !important;
+      font-weight: 800;
+      font-size: 14.5px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      text-decoration: none !important;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      display: inline-block;
+    }
+    .stat-services-area .ss-cta-btn:hover {
+      background-color: #fde047;
+      transform: translateY(-2px);
+    }
+    .stat-services-area .ss-website-url {
+      font-size: 12px;
+      color: #e2e8f0;
+      letter-spacing: 0.4px;
+    }
+
+    /* ==============================
+       PAGE 3: SOFTWARE
+       ============================== */
+    .sw-portal {
+      color: #1f2937;
+      line-height: 1.65;
+    }
+    .sw-card-shell {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+    .sw-title {
+      font-size: 24px;
+      color: #0f172a;
+      margin: 0 0 14px 0;
+      font-weight: 700;
+    }
+    .sw-lead {
+      margin: 0 0 14px 0;
+      color: #334155;
+    }
+    .sw-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .sw-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .sw-item h3 {
+      font-size: 18px;
+      color: #0b2e59;
+      margin: 0 0 10px 0;
+    }
+    .sw-item p {
+      font-size: 14px;
+      color: #475569;
+      margin: 0 0 16px 0;
+    }
+    .sw-btn {
+      display: inline-block;
+      background: #0284c7;
+      color: #ffffff !important;
+      text-decoration: none !important;
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .sw-btn:hover {
+      background: #0369a1;
+    }
+
+    @media (max-width: 600px) {
+      .stat-services-area .ss-guarantees {
+        grid-template-columns: 1fr;
+        width: 100%;
+      }
+      .stat-services-area .ss-hero h1 {
+        font-size: 22px;
+      }
+      .nav-btn {
+        padding: 12px 14px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>vinaitheerthan.com</h1>
+    <p>Books, Statistical Services & Software</p>
+  </header>
+
+  <nav aria-label="Main Navigation">
+    <div class="nav-container">
+      <button class="nav-btn active" onclick="showPage('books', this)">Books</button>
+      <button class="nav-btn" onclick="showPage('services', this)">Statistical Services</button>
+      <button class="nav-btn" onclick="showPage('software', this)">Software</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- BOOKS SECTION -->
+    <section id="books" class="page-section active">
+      <div class="books-page">
+        <div class="books-intro">
+          Books and monographs covering research methodology, mathematics for AI, SQL, Bayesian inference, biostatistics in R, machine learning, and business intelligence.
+        </div>
+
+        <div class="books-grid">
+          <article class="book-entry">
+            <div>
+              <div class="book-cover-box">
+                <a href="https://link.amazon/B08R1oMKM" rel="nofollow sponsored noopener" target="_blank">
+                  <img loading="lazy" alt="Research Methodology and the Role of Artificial Intelligence cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81AhFuyF+ZL._SL1500_.jpg" />
+                </a>
+              </div>
+              <span class="book-year">2026</span>
+              <h3 class="book-title">Research Methodology and the Role of Artificial Intelligence: Foundations, Designs, and Computational Workflows</h3>
+              <p class="book-meta"><strong>ISBN:</strong> 979-8150929593</p>
+            </div>
+            <div class="amazon-buy-wrap">
+              <a class="amazon-book-btn" href="https://link.amazon/B08R1oMKM" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+            </div>
+          </article>
+
+          <article class="book-entry">
+            <div>
+              <div class="book-cover-box">
+                <a href="https://link.amazon/B07bzwfWw" rel="nofollow sponsored noopener" target="_blank">
+                  <img loading="lazy" alt="Mastering SQL cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71vUhTzwrUL._SL1500_.jpg" />
+                </a>
+              </div>
+              <span class="book-year">2026</span>
+              <h3 class="book-title">Mastering SQL: Fundamentals and Advanced Concepts</h3>
+              <p class="book-meta"><strong>ISBN:</strong> 979-8175251426</p>
+            </div>
+            <div class="amazon-buy-wrap">
+              <a class="amazon-book-btn" href="https://link.amazon/B07bzwfWw" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+            </div>
+          </article>
+
+          <article class="book-entry">
+            <div>
+              <div class="book-cover-box">
+                <a href="https://link.amazon/B01FeYDXs" rel="nofollow sponsored noopener" target="_blank">
+                  <img loading="lazy" alt="Machine Learning Algorithms cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61JpJJwrlXS._SL1000_.jpg" />
+                </a>
+              </div>
+              <span class="book-year">2023</span>
+              <h3 class="book-title">Machine Learning Algorithms for Data Scientists: An Overview</h3>
+              <p class="book-meta"><strong>ISBN:</strong> 123-0006566319</p>
+            </div>
+            <div class="amazon-buy-wrap">
+              <a class="amazon-book-btn" href="https://link.amazon/B01FeYDXs" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+            </div>
+          </article>
+
+          <article class="book-entry">
+            <div>
+              <div class="book-cover-box">
+                <a href="https://link.amazon/B0daKFRTN" rel="nofollow sponsored noopener" target="_blank">
+                  <img loading="lazy" alt="Overview of Bayesian Approach cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61jFvpBNV-L._SL1500_.jpg" />
+                </a>
+              </div>
+              <span class="book-year">2022</span>
+              <h3 class="book-title">Overview of Bayesian Approach to Statistical Methods</h3>
+              <p class="book-meta"><strong>ISBN:</strong> 978-9356201187</p>
+            </div>
+            <div class="amazon-buy-wrap">
+              <a class="amazon-book-btn" href="https://link.amazon/B0daKFRTN" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+            </div>
+          </article>
+
+          <article class="book-entry">
+            <div>
+              <div class="book-cover-box">
+                <a href="https://link.amazon/B0bLqFXGO" rel="nofollow sponsored noopener" target="_blank">
+                  <img loading="lazy" alt="Biostatistics Explored Through R Software cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61a-FvXmdLL._SL1500_.jpg" />
+                </a>
+              </div>
+              <span class="book-year">2021</span>
+              <h3 class="book-title">Biostatistics Explored Through R Software: An Overview</h3>
+              <p class="book-meta"><strong>ISBN:</strong> 978-9354936586</p>
+            </div>
+            <div class="amazon-buy-wrap">
+              <a class="amazon-book-btn" href="https://link.amazon/B0bLqFXGO" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+            </div>
+          </article>
+
+          <article class="book-entry">
+            <div>
+              <div class="book-cover-box">
+                <a href="https://link.amazon/B08CGLow1" rel="nofollow sponsored noopener" target="_blank">
+                  <img loading="lazy" alt="Business Intelligence: An overview cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51hMIi5IdzL._SL1000_.jpg" />
+                </a>
+              </div>
+              <span class="book-year">2021</span>
+              <h3 class="book-title">Business Intelligence: An Overview</h3>
+              <p class="book-meta"><strong>ISBN:</strong> 979-8724184502</p>
+            </div>
+            <div class="amazon-buy-wrap">
+              <a class="amazon-book-btn" href="https://link.amazon/B08CGLow1" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICAL SERVICES SECTION -->
+    <section id="services" class="page-section">
+      <div class="stat-services-area">
+        <div class="ss-hero">
+          <div class="ss-hero-main">
+            <span class="ss-eyebrow">Data  |  Analysis  |  Insights  |  Better Decisions</span>
+            <h1>STATISTICAL <span>SERVICES OFFERED</span></h1>
+            <p>Professional Statistical Analysis Services for Research, Business & Academic Needs</p>
+          </div>
+          <div class="ss-guarantees">
+            <div class="ss-badge badge-blue">
+              <span class="badge-check">✔</span>
+              <span>Accurate Results</span>
+            </div>
+            <div class="ss-badge badge-green">
+              <span class="badge-check">✔</span>
+              <span>On-Time Delivery</span>
+            </div>
+            <div class="ss-badge badge-purple">
+              <span class="badge-check">✔</span>
+              <span>Confidentiality</span>
+            </div>
+            <div class="ss-badge badge-amber">
+              <span class="badge-check">✔</span>
+              <span>Reasonable Pricing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ss-row ss-grid-2">
+          <div class="ss-card theme-blue">
+            <div class="ss-card-header">
+              <span class="ss-icon">📊</span>
+              <h2>Basic & Inferential Statistics</h2>
+            </div>
+            <div class="ss-card-body ss-two-col-list">
+              <ul>
+                <li>Data Summary & Visualization</li>
+                <li>Measures of Central Tendency & Dispersion</li>
+                <li>Frequency Tables & Graphs</li>
+                <li>Correlation & Cross-tabulation (Chi-square, Fisher's Exact)</li>
+              </ul>
+              <ul>
+                <li>Hypothesis Testing (Parametric & Non-parametric)</li>
+                <li>Confidence Intervals & p-value Analysis</li>
+                <li>Effect Size & Power Analysis</li>
+                <li>Assumption & Normality Checking</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ss-card theme-purple">
+            <div class="ss-card-header">
+              <span class="ss-icon">📈</span>
+              <h2>Regression Analysis</h2>
+            </div>
+            <div class="ss-card-body ss-two-col-list">
+              <ul>
+                <li>Linear Regression</li>
+                <li>Multiple & Stepwise Regression</li>
+                <li>Logistic (Binary, Ordinal & Multinomial)</li>
+                <li>Poisson & Negative Binomial</li>
+              </ul>
+              <ul>
+                <li>Ridge, Lasso & Elastic Net</li>
+                <li>Quantile, Robust & Nonlinear Regression</li>
+                <li>Survival / Cox Regression</li>
+                <li>Model Diagnostics & Interpretation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ss-row ss-grid-4">
+          <div class="ss-card theme-amber">
+            <div class="ss-card-header">
+              <span class="ss-icon">⏱</span>
+              <h2>Time Series Analysis</h2>
+            </div>
+            <div class="ss-card-body">
+              <ul>
+                <li>Trend Analysis</li>
+                <li>Seasonal Decomposition</li>
+                <li>Forecasting (Exponential Smoothing, Holt-Winters)</li>
+                <li>ARIMA, SARIMA & ARIMAX Models</li>
+                <li>Stationarity Testing (ADF, KPSS)</li>
+                <li>ACF / PACF & Model Selection</li>
+                <li>VAR & Granger Causality</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ss-card theme-red">
+            <div class="ss-card-header">
+              <span class="ss-icon">📊</span>
+              <h2>ANOVA & Comparative Analysis</h2>
+            </div>
+            <div class="ss-card-body">
+              <ul>
+                <li>One-way ANOVA</li>
+                <li>Two-way ANOVA & Post-hoc Tests</li>
+                <li>Repeated Measures ANOVA</li>
+                <li>ANCOVA & MANOVA</li>
+                <li>t-test (Independent & Paired)</li>
+                <li>Non-parametric Tests (Mann-Whitney, Kruskal-Wallis, Friedman, Wilcoxon)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ss-card theme-teal">
+            <div class="ss-card-header">
+              <span class="ss-icon">🧬</span>
+              <h2>Biostatistics</h2>
+            </div>
+            <div class="ss-card-body">
+              <ul>
+                <li>Clinical Trial Data Analysis</li>
+                <li>Epidemiological Data Analysis</li>
+                <li>Survival Analysis (Kaplan-Meier, Cox)</li>
+                <li>Diagnostic Test Analysis (Sensitivity, Specificity, ROC Curve)</li>
+                <li>Incidence / Prevalence Analysis</li>
+                <li>Risk Factor Analysis (Odds Ratio, Relative Risk)</li>
+                <li>Meta-analysis & Systematic Reviews</li>
+                <li>Agreement Analysis (Kappa, ICC, Bland-Altman)</li>
+                <li>Reporting as per Biomedical Standards (CONSORT, STROBE)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ss-card theme-plum">
+            <div class="ss-card-header">
+              <span class="ss-icon">🗃</span>
+              <h2>Sample Size & Power Analysis</h2>
+            </div>
+            <div class="ss-card-body">
+              <ul>
+                <li>Sample Size Calculation (for various study designs)</li>
+                <li>Power Analysis (G*Power, PASS)</li>
+                <li>Effect Size Estimation</li>
+                <li>Design of Experiments</li>
+                <li>Non-inferiority & Equivalence Studies</li>
+                <li>Software-based and Formula-based Approach</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ss-row ss-grid-3">
+          <div class="ss-card theme-sky">
+            <div class="ss-card-header">
+              <span class="ss-icon">💻</span>
+              <h2>SAS Analysis & Reporting</h2>
+            </div>
+            <div class="ss-card-body">
+              <ul>
+                <li>Data Management & Cleaning</li>
+                <li>Statistical Analysis (All Procedures)</li>
+                <li>Macros & Automation</li>
+                <li>Graphical Reporting (ODS)</li>
+                <li>Custom SAS Programs</li>
+                <li>Support & Consultation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ss-card theme-green">
+            <div class="ss-card-header">
+              <span class="ss-icon">📊</span>
+              <h2>Data Management & Visualization</h2>
+            </div>
+            <div class="ss-card-body">
+              <ul>
+                <li>Data Cleaning & Validation</li>
+                <li>Missing-Data Imputation (Mean, KNN, MICE)</li>
+                <li>Outlier Detection & Treatment</li>
+                <li>Data Transformation & Recoding</li>
+                <li>Merging, Reshaping & Pivoting</li>
+                <li>Dashboards & Publication-quality Graphs (Power BI, Tableau, ggplot2)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ss-card theme-orange">
+            <div class="ss-card-header">
+              <span class="ss-icon">🤖</span>
+              <h2>AI & Machine Learning</h2>
+            </div>
+            <div class="ss-card-body">
+              <ul>
+                <li>Predictive Modeling & Forecasting</li>
+                <li>Supervised & Unsupervised Learning (Random Forest, XGBoost, SVM)</li>
+                <li>Deep Learning & Neural Networks</li>
+                <li>Natural Language Processing (NLP)</li>
+                <li>Feature Engineering & Hyperparameter Tuning</li>
+                <li>Model Validation (Cross-validation, ROC / AUC)</li>
+                <li>Explainable AI (SHAP, LIME)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ss-advanced-section">
+          <div class="ss-advanced-header">
+            <span class="ss-sigma">Σ</span>
+            <h2>Advanced Statistical Tools</h2>
+          </div>
+          <div class="ss-grid-4">
+            <div class="ss-subcard">
+              <h3>Multivariate Analysis</h3>
+              <ul>
+                <li>PCA & Factor Analysis (EFA / CFA)</li>
+                <li>Cluster Analysis (K-means, Hierarchical)</li>
+                <li>Discriminant Analysis</li>
+                <li>MANOVA & Canonical Correlation</li>
+                <li>Multidimensional Scaling</li>
+              </ul>
+            </div>
+
+            <div class="ss-subcard">
+              <h3>Advanced Modeling</h3>
+              <ul>
+                <li>GLM / GLMM & Mixed-Effects Models</li>
+                <li>Multilevel (Hierarchical) Models</li>
+                <li>Generalized Estimating Equations (GEE)</li>
+                <li>Structural Equation Modeling & Path Analysis</li>
+                <li>Bayesian Analysis (MCMC)</li>
+                <li>Spatial Data Analysis</li>
+              </ul>
+            </div>
+
+            <div class="ss-subcard">
+              <h3>Resampling & Robust Methods</h3>
+              <ul>
+                <li>Bootstrap & Permutation Tests</li>
+                <li>Monte Carlo Simulation</li>
+                <li>Multiple-Testing Correction (Bonferroni, FDR)</li>
+                <li>Robust & Nonparametric Methods</li>
+                <li>Sensitivity Analysis</li>
+              </ul>
+            </div>
+
+            <div class="ss-subcard">
+              <h3>Survey, Quality & Reliability</h3>
+              <ul>
+                <li>Questionnaire Analysis (Cronbach's Alpha, IRT)</li>
+                <li>Statistical Process Control (Control Charts)</li>
+                <li>Process Capability (Cp / Cpk) & Six Sigma</li>
+                <li>Response Surface & Factorial Designs</li>
+                <li>Competing Risks & Frailty Models</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ss-tools-section">
+          <div class="ss-tools-title-wrap">
+            <h2 class="ss-tools-title">SOFTWARE & TOOLS WE WORK WITH</h2>
+          </div>
+          <div class="ss-tools-grid">
+            <div class="ss-tool-item"><span class="tool-badge tool-spss">SPSS</span><span>SPSS</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-r">R</span><span>R</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-sas">SAS</span><span>SAS</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-stata">STATA</span><span>Stata</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-excel">X</span><span>Excel</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-python">Py</span><span>Python</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-prism">GP</span><span>GraphPad Prism</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-minitab">M</span><span>Minitab</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-epi">Epi</span><span>Epi Info</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-matlab">ML</span><span>MATLAB</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-gpower">G*</span><span>G*Power / PASS</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-pbi">PBI</span><span>Power BI</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-tableau">✧</span><span>Tableau</span></div>
+            <div class="ss-tool-item"><span class="tool-badge tool-other">⚙</span><span>Other Tools</span></div>
+          </div>
+        </div>
+
+        <div class="ss-cta-banner">
+          <div class="ss-cta-text">
+            <h3>From Raw Data to Meaningful Insights</h3>
+            <p>Let's turn your data into results!</p>
+          </div>
+          <div class="ss-cta-action">
+            <a class="ss-cta-btn" href="https://www.vinaitheerthan.com/contactme.php" rel="noopener" target="_blank">✉ Contact Now</a>
+            <span class="ss-website-url">www.vinaitheerthan.com</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFTWARE SECTION -->
+    <section id="software" class="page-section">
+      <div class="sw-portal">
+        <div class="sw-card-shell">
+          <h2 class="sw-title">Welcome to Vinaitheerthan's Software Portal</h2>
+          <p class="sw-lead">
+            Explore a wide range of academic resources, biostatistical tutorials, SAS programming utilities, and professional Windows desktop applications designed to streamline statistical data analysis, local image editing, batch sizing, DPI management, document editing, and accounting management.
+          </p>
+          <p class="sw-lead">
+            Quick links to check out our flagship desktop tools: <strong>Statistical Methods (StatsVinai)</strong>, <strong>AMBS</strong>, <strong>Image Suite</strong>, <strong>Doceditor</strong>, and <strong>Accounting Management System</strong>, all built for secure, 100% offline local performance.
+          </p>
+
+          <div class="sw-grid">
+            <div class="sw-item">
+              <div>
+                <h3>Statistical Methods</h3>
+                <p>No-code statistical software for data cleaning, tests, regression, and 25 graph types.</p>
+              </div>
+              <a class="sw-btn" href="https://www.vinaitheerthan.com/statsvinai.php" rel="noopener" target="_blank">View Details →</a>
+            </div>
+
+            <div class="sw-item">
+              <div>
+                <h3>AMBS App</h3>
+                <p>Fast local image resizer and DPI convertor for Windows.</p>
+              </div>
+              <a class="sw-btn" href="https://www.vinaitheerthan.com/ambs.php" rel="noopener" target="_blank">View Details →</a>
+            </div>
+
+            <div class="sw-item">
+              <div>
+                <h3>Image Suite</h3>
+                <p>Full-featured desktop image editor and batch processing utility.</p>
+              </div>
+              <a class="sw-btn" href="https://www.vinaitheerthan.com/imagesuite.php" rel="noopener" target="_blank">View Details →</a>
+            </div>
+
+            <div class="sw-item">
+              <div>
+                <h3>Doceditor</h3>
+                <p>Modern lightweight desktop document editor for .docx and .txt.</p>
+              </div>
+              <a class="sw-btn" href="https://www.vinaitheerthan.com/doceditor.php" rel="noopener" target="_blank">View Details →</a>
+            </div>
+
+            <div class="sw-item">
+              <div>
+                <h3>Accounting App</h3>
+                <p>Comprehensive accounting management system for desktop.</p>
+              </div>
+              <a class="sw-btn" href="https://www.vinaitheerthan.com/accpack.php" rel="noopener" target="_blank">View Details →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Vinaitheerthan. All rights reserved.
+  </footer>
+
+  <script>
+    function showPage(pageId, btnElement) {
+      document.querySelectorAll('.page-section').forEach(function (section) {
+        section.classList.remove('active');
+      });
+      document.querySelectorAll('.nav-btn').forEach(function (btn) {
+        btn.classList.remove('active');
+      });
+      document.getElementById(pageId).classList.add('active');
+      if (btnElement) {
+        btnElement.classList.add('active');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>Welcome to vinaitheerthan.com
