@@ -601,6 +601,15 @@
       }
     }
   </style>
+<style id="align-fix">
+.books-grid .book-entry{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0}
+.book-entry .book-cover-box{width:125px;height:190px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center}
+.book-entry .book-cover-box img{width:auto;height:auto;max-width:125px;max-height:190px}
+.book-entry .book-year{justify-self:start;align-self:start}
+.book-entry .book-title,.book-entry .book-meta{align-self:start}
+.book-entry .amazon-buy-wrap{align-self:end;text-align:center}
+.book-entry .amazon-book-btn{box-sizing:border-box;width:100%;text-align:center}
+</style>
 </head>
 <body>
 
@@ -627,106 +636,139 @@
 
         <div class="books-grid">
           <article class="book-entry">
-            <div>
-              <div class="book-cover-box">
-                <a href="https://link.amazon/B08R1oMKM" rel="nofollow sponsored noopener" target="_blank">
-                  <img loading="lazy" alt="Research Methodology and the Role of Artificial Intelligence cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81AhFuyF+ZL._SL1500_.jpg" />
-                </a>
-              </div>
-              <span class="book-year">2026</span>
-              <h3 class="book-title">Research Methodology and the Role of Artificial Intelligence: Foundations, Designs, and Computational Workflows</h3>
-              <p class="book-meta"><strong>ISBN:</strong> 979-8150929593</p>
-            </div>
-            <div class="amazon-buy-wrap">
-              <a class="amazon-book-btn" href="https://link.amazon/B08R1oMKM" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
-              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
-            </div>
-          </article>
+      <div class="book-cover-box"><a href="https://link.amazon/B08R1oMKM" rel="nofollow sponsored noopener" target="_blank"><img alt="Research Methodology and the Role of Artificial Intelligence cover" loading="lazy" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81AhFuyF+ZL._SL1500_.jpg"/></a></div>
+      <span class="book-year">2026</span>
+      <h3 class="book-title">Research Methodology and the Role of Artificial Intelligence: Foundations, Designs, and Computational Workflows</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 979-8150929593</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://link.amazon/B08R1oMKM" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
 
           <article class="book-entry">
-            <div>
-              <div class="book-cover-box">
-                <a href="https://link.amazon/B07bzwfWw" rel="nofollow sponsored noopener" target="_blank">
-                  <img loading="lazy" alt="Mastering SQL cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71vUhTzwrUL._SL1500_.jpg" />
-                </a>
-              </div>
-              <span class="book-year">2026</span>
-              <h3 class="book-title">Mastering SQL: Fundamentals and Advanced Concepts</h3>
-              <p class="book-meta"><strong>ISBN:</strong> 979-8175251426</p>
-            </div>
-            <div class="amazon-buy-wrap">
-              <a class="amazon-book-btn" href="https://link.amazon/B07bzwfWw" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
-              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
-            </div>
-          </article>
+      <div class="book-cover-box"><a href="https://link.amazon/B07bzwfWw" rel="nofollow sponsored noopener" target="_blank"><img alt="Mastering SQL cover" loading="lazy" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71vUhTzwrUL._SL1500_.jpg"/></a></div>
+      <span class="book-year">2026</span>
+      <h3 class="book-title">Mastering SQL: Fundamentals and Advanced Concepts</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 979-8175251426</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://link.amazon/B07bzwfWw" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
 
           <article class="book-entry">
-            <div>
-              <div class="book-cover-box">
-                <a href="https://link.amazon/B01FeYDXs" rel="nofollow sponsored noopener" target="_blank">
-                  <img loading="lazy" alt="Machine Learning Algorithms cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61JpJJwrlXS._SL1000_.jpg" />
-                </a>
-              </div>
-              <span class="book-year">2023</span>
-              <h3 class="book-title">Machine Learning Algorithms for Data Scientists: An Overview</h3>
-              <p class="book-meta"><strong>ISBN:</strong> 123-0006566319</p>
-            </div>
-            <div class="amazon-buy-wrap">
-              <a class="amazon-book-btn" href="https://link.amazon/B01FeYDXs" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
-              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
-            </div>
-          </article>
+      <div class="book-cover-box"><a href="https://link.amazon/B01FeYDXs" rel="nofollow sponsored noopener" target="_blank"><img alt="Machine Learning Algorithms cover" loading="lazy" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61JpJJwrlXS._SL1000_.jpg"/></a></div>
+      <span class="book-year">2023</span>
+      <h3 class="book-title">Machine Learning Algorithms for Data Scientists: An Overview</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 123-0006566319</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://link.amazon/B01FeYDXs" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
 
           <article class="book-entry">
-            <div>
-              <div class="book-cover-box">
-                <a href="https://link.amazon/B0daKFRTN" rel="nofollow sponsored noopener" target="_blank">
-                  <img loading="lazy" alt="Overview of Bayesian Approach cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61jFvpBNV-L._SL1500_.jpg" />
-                </a>
-              </div>
-              <span class="book-year">2022</span>
-              <h3 class="book-title">Overview of Bayesian Approach to Statistical Methods</h3>
-              <p class="book-meta"><strong>ISBN:</strong> 978-9356201187</p>
-            </div>
-            <div class="amazon-buy-wrap">
-              <a class="amazon-book-btn" href="https://link.amazon/B0daKFRTN" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
-              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
-            </div>
-          </article>
+      <div class="book-cover-box"><a href="https://link.amazon/B0daKFRTN" rel="nofollow sponsored noopener" target="_blank"><img alt="Overview of Bayesian Approach cover" loading="lazy" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61jFvpBNV-L._SL1500_.jpg"/></a></div>
+      <span class="book-year">2022</span>
+      <h3 class="book-title">Overview of Bayesian Approach to Statistical Methods</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 978-9356201187</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://link.amazon/B0daKFRTN" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
 
           <article class="book-entry">
-            <div>
-              <div class="book-cover-box">
-                <a href="https://link.amazon/B0bLqFXGO" rel="nofollow sponsored noopener" target="_blank">
-                  <img loading="lazy" alt="Biostatistics Explored Through R Software cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61a-FvXmdLL._SL1500_.jpg" />
-                </a>
-              </div>
-              <span class="book-year">2021</span>
-              <h3 class="book-title">Biostatistics Explored Through R Software: An Overview</h3>
-              <p class="book-meta"><strong>ISBN:</strong> 978-9354936586</p>
-            </div>
-            <div class="amazon-buy-wrap">
-              <a class="amazon-book-btn" href="https://link.amazon/B0bLqFXGO" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
-              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
-            </div>
-          </article>
+      <div class="book-cover-box"><a href="https://link.amazon/B0bLqFXGO" rel="nofollow sponsored noopener" target="_blank"><img alt="Biostatistics Explored Through R Software cover" loading="lazy" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61a-FvXmdLL._SL1500_.jpg"/></a></div>
+      <span class="book-year">2021</span>
+      <h3 class="book-title">Biostatistics Explored Through R Software: An Overview</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 978-9354936586</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://link.amazon/B0bLqFXGO" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
 
           <article class="book-entry">
-            <div>
-              <div class="book-cover-box">
-                <a href="https://link.amazon/B08CGLow1" rel="nofollow sponsored noopener" target="_blank">
-                  <img loading="lazy" alt="Business Intelligence: An overview cover" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51hMIi5IdzL._SL1000_.jpg" />
-                </a>
-              </div>
-              <span class="book-year">2021</span>
-              <h3 class="book-title">Business Intelligence: An Overview</h3>
-              <p class="book-meta"><strong>ISBN:</strong> 979-8724184502</p>
-            </div>
-            <div class="amazon-buy-wrap">
-              <a class="amazon-book-btn" href="https://link.amazon/B08CGLow1" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
-              <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
-            </div>
-          </article>
+      <div class="book-cover-box"><a href="https://link.amazon/B08CGLow1" rel="nofollow sponsored noopener" target="_blank"><img alt="Business Intelligence: An overview cover" loading="lazy" src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51hMIi5IdzL._SL1000_.jpg"/></a></div>
+      <span class="book-year">2021</span>
+      <h3 class="book-title">Business Intelligence: An Overview</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 979-8724184502</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://link.amazon/B08CGLow1" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
+
+    <article class="book-entry">
+      <div class="book-cover-box"><a href="https://books2read.com/u/mKR2kv" rel="nofollow noopener" target="_blank"><img alt="Stock price analysis through Statistical and Data ... cover" loading="lazy" src="https://books2read-prod.s3.amazonaws.com/CACHE/images/ubl_book_images/book_display_image_xrLDQnl/5914c911843d5ec0a18fd91ea292f6fb
+"/></a></div>
+      <span class="book-year" style="visibility:hidden">-</span>
+      <h3 class="book-title">Stock price analysis through Statistical and Data ...</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 978-9354579738</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://books2read.com/u/mKR2kv" rel="nofollow noopener" target="_blank">Get the Book</a>
+        
+      </div>
+    </article>
+
+    <article class="book-entry">
+      <div class="book-cover-box"><a href="https://www.amazon.com/dp/B0HJCRG2M6/" rel="nofollow sponsored noopener" target="_blank"><img alt="Biostatistics with SAS: From Data to Decisions in Clinical Research cover" loading="lazy" src="https://m.media-amazon.com/images/I/71eTwQiV3XL._SL1499_.jpg"/></a></div>
+      <span class="book-year" style="visibility:hidden">-</span>
+      <h3 class="book-title">Biostatistics with SAS: From Data to Decisions in Clinical Research</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 979-8173170170</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://www.amazon.com/dp/B0HJCRG2M6/" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
+
+    <article class="book-entry">
+      <div class="book-cover-box"><a href="https://www.amazon.com/dp/B0HLWC45KD" rel="nofollow sponsored noopener" target="_blank"><img alt="Calculus and Linear Algebra: Fundamentals and Applications: For Data Scientist and AI Professionals cover" loading="lazy" src="https://m.media-amazon.com/images/I/61uH1JG1yxL._SL1499_.jpg"/></a></div>
+      <span class="book-year" style="visibility:hidden">-</span>
+      <h3 class="book-title">Calculus and Linear Algebra: Fundamentals and Applications: For Data Scientist and AI Professionals</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 979-8178637906</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://www.amazon.com/dp/B0HLWC45KD" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
+
+    <article class="book-entry">
+      <div class="book-cover-box"><a href="https://www.amazon.com/dp/B0HNP9KTTM" rel="nofollow sponsored noopener" target="_blank"><img alt="Forecasting: Principles, Methods, and Modern Architectures: A Comprehensive book on Time Series Forecasting, from Classical Statistics to Foundation Models cover" loading="lazy" src="https://m.media-amazon.com/images/I/617uYpCa3xL._SL1499_.jpg"/></a></div>
+      <span class="book-year" style="visibility:hidden">-</span>
+      <h3 class="book-title">Forecasting: Principles, Methods, and Modern Architectures: A Comprehensive book on Time Series Forecasting, from Classical Statistics to Foundation Models</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 979-8163921775</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://www.amazon.com/dp/B0HNP9KTTM" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
+
+    <article class="book-entry">
+      <div class="book-cover-box"><a href="https://books2read.com/DeepLeanringmodels" rel="nofollow noopener" target="_blank"><img alt="Deep Learning Algorithms and Models: An Overview cover" loading="lazy" src="https://books2read-prod.s3.amazonaws.com/CACHE/images/ubl_book_images/book_display_image_tHwNszt/da0d5f7e50e0be0763894cf08784da8a
+"/></a></div>
+      <span class="book-year" style="visibility:hidden">-</span>
+      <h3 class="book-title">Deep Learning Algorithms and Models: An Overview</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 978-9334579826</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://books2read.com/DeepLeanringmodels" rel="nofollow noopener" target="_blank">Get the Book</a>
+        
+      </div>
+    </article>
+
+    <article class="book-entry">
+      <div class="book-cover-box"><a href="https://www.amazon.com/dp/B0HXDZ4VJZ/" rel="nofollow sponsored noopener" target="_blank"><img alt="Meta Analysis and Systematic Review: An Overview cover" loading="lazy" src="https://m.media-amazon.com/images/I/714dqwVz48L._SL1360_.jpg"/></a></div>
+      <span class="book-year" style="visibility:hidden">-</span>
+      <h3 class="book-title">Meta Analysis and Systematic Review: An Overview</h3>
+      <p class="book-meta"><strong>ISBN:</strong> 979-8237359985</p>
+      <div class="amazon-buy-wrap">
+        <a class="amazon-book-btn" href="https://www.amazon.com/dp/B0HXDZ4VJZ/" rel="nofollow sponsored noopener" target="_blank">Buy on Amazon</a>
+        <span class="amazon-mini-disclosure">As an Amazon Associate we earn from qualifying purchases</span>
+      </div>
+    </article>
+
         </div>
       </div>
     </section>
